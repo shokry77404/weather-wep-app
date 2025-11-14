@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+    <style>
+    
+
+    </style>
+</head>
+<body>
+    <div class="container">
+       
+        <aside class="sidebar">
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for places..." id="search-input">
+                </div>
+                <button class="search-btn" id="search-btn">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+
+            <div class="weather-image" id="weather-image">
+                <div class="loading-container" id="sidebar-loading">
+                    <div class="loading-spinner"></div>
+                </div>
+                <img src="" alt="Weather condition" id="weather-icon" style="display: none;">
+            </div>
+
+            <div class="temperature">
+                <span id="current-temp">--</span><span id="temp-unit">°C</span>
+            </div>
+
+            <div class="weather-condition" id="weather-condition">Loading...</div>
+
+            <div class="date-location">
+                <div class="date" id="current-date">--</div>
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="current-location">--</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="unit-toggle">
+                <button class="unit-btn active" id="celsius-btn" aria-label="Celsius">°C</button>
+                <button class="unit-btn" id="fahrenheit-btn" aria-label="Fahrenheit">°F</button>
+            </div>
+
+            <div class="error-message" id="error-message">
+                City not found. Please try another search.
+            </div>
+
+            <div class="success-message" id="success-message">
+                Weather data updated successfully!
+            </div>
+
+            <div class="loading-container" id="main-loading" style="display: none;">
+                <div class="loading-spinner"></div>
+            </div>
+
+            <div class="weather-cards" id="forecast-container">
+
+            </div>
+
+            <h2 class="highlight-title">Today's Highlights</h2>
+            <div class="highlights-grid" id="highlights-container">
+                <div class="highlight-card">
+                    <div class="highlight-card-title">Wind Status</div>
+                    <div class="highlight-value"><span id="wind-speed">--</span> mph</div>
+                    <div class="wind-direction">
+                        <div class="direction-icon">
+                            <i class="fas fa-location-arrow" id="wind-direction-icon"></i>
+                        </div>
+                        <div class="direction-text" id="wind-direction">--</div>
+                    </div>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-card-title">Humidity</div>
+                    <div class="highlight-value"><span id="humidity">--</span>%</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="humidity-bar"></div>
+                    </div>
+                    <div class="progress-labels">
+                        <span>0</span>
+                        <span>50</span>
+                        <span>100</span>
+                    </div>
+                    <div class="progress-percentage">%</div>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-card-title">Visibility</div>
+                    <div class="highlight-value"><span id="visibility">--</span> miles</div>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-card-title">Air Pressure</div>
+                    <div class="highlight-value"><span id="air-pressure">--</span> mb</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Created by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>. Coded by <a href="#" rel="noopener">shokry mohamed</a>.</p>
+    </footer>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
